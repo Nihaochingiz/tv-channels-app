@@ -1,0 +1,24 @@
+{
+  "channels": [
+    {"number": "1", "name": "Первый канал"},
+    {"number": "2", "name": "Россия 1"},
+    {"number": "3", "name": "НТВ"},
+    {"number": "4", "name": "СТС"},
+    {"number": "5", "name": "ТНТ"},
+    {"number": "6", "name": "РЕН ТВ"},
+    {"number": "7", "name": "ТВЦ"},
+    {"number": "8", "name": "Домашний"},
+    {"number": "9", "name": "Матч ТВ"},
+    {"number": "10", "name": "Карусель"},
+    {"number": "11", "name": "Пятница"},
+    {"number": "12", "name": "Звезда"},
+    {"number": "13", "name": "Мир"},
+    {"number": "14", "name": "ТВ3"},
+    {"number": "15", "name": "Ю"},
+    {"number": "16", "name": "Че"},
+    {"number": "17", "name": "Муз-ТВ"},
+    {"number": "18", "name": "Дисней"},
+    {"number": "19", "name": "Cartoon Network"},
+    {"number": "20", "name": "Europa Plus TV"}
+  ]
+}

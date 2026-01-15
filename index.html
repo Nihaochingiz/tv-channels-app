@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TV Channels</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📺 Телеканалы</h1>
+        
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Поиск по номеру или названию..." autofocus>
+            <div id="searchCount">Всего каналов: 0</div>
+        </div>
+        
+        <div class="channels-container">
+            <div id="channelsList" class="channels-list">
+                <!-- Каналы будут загружены здесь -->
+            </div>
+        </div>
+        
+        <div class="footer">
+            <div id="status">Загрузка каналов...</div>
+        </div>
+    </div>
+    
+    <script src="renderer.js"></script>
+</body>
+</html>
